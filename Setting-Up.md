@@ -1,14 +1,14 @@
-### Sign up for the following accounts
+### Sign Up for Required Accounts
 - **Line**
 - **Heroku**: https://www.heroku.com/
 
-### Install required tools
+### Install Required Tools
 - **python 3**: https://www.python.org/downloads/
 - **git**: https://git-scm.com/downloads
 - **Heroku CLI**: https://devcenter.heroku.com/articles/heroku-cli#download-and-install
 
 ### Register a bot on Line Developers
-- Go to https://developers.line.biz/ and sign in your account
+- Go to https://developers.line.biz/ and sign in to your account
 
 - Choose an existing provider, or create a new one
     ![](https://i.imgur.com/Jid6jIa.png)
@@ -22,9 +22,9 @@
 
 - Complete the form and press Create
 
-### Copy this project
+### Copy this Project
 - If you have Github account, you can fork this project and clone that
-- Otherwise you may just do clone or download zip directly
+- Otherwise you may just do clone from here or download zip file directly
 
 
 ### Deploy to Heroku
@@ -33,7 +33,7 @@
 ```
 cd F:\LineBot-IoT
 ```
-- Login to your heroku account (You may be prompted "press any key to continue", then you will be directed to the login site)
+- Login to your heroku account (You may be prompted "Press any key to continue", then you will be directed to the login site)
 ```
 heroku login
 ```
