@@ -72,7 +72,11 @@ git push heroku master
 
 
 ## Test your effort!
-- Try send some message to the bot!
+- Try send some message to the bot! It should response with "Hello World! ..."
 > The link to your bot is in "Messaging API" section of Line Developers Console
 
-![](https://i.imgur.com/0J8hstt.png)
+- If you see message other message appear with that, please check auto-reply setting in Line Developer Console
+![](https://i.imgur.com/5PjT29d.png)
+![](https://i.imgur.com/6sCmwRm.png)
+
+<!-- ![](https://i.imgur.com/0J8hstt.png) -->
