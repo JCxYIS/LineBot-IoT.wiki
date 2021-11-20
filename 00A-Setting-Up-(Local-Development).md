@@ -64,12 +64,14 @@ git push heroku master
 ![](https://i.imgur.com/Ucnb2k4.png)
  -->
 
-- Go to [Line Developers](https://developers.line.biz/), tell Line where our bot is
+
+## Tell Line where our bot is
+- Go to [Line Developers](https://developers.line.biz/), and key in the url of our bot
 
 ![](https://i.imgur.com/PMSzfEc.png)
 
 
-### Test your effort!
+## Test your effort!
 - Try send some message to the bot!
 > The link to your bot is in "Messaging API" section of Line Developers Console
 
