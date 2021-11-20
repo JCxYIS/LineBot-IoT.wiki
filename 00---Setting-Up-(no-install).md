@@ -20,7 +20,7 @@
 - Complete the form and press Create
 
 ## Clone this Project
-- Click "**Clone**" on the top right
+- Click "**Clone**" on the top right of this page
 
 
 ## Deploy to Heroku
