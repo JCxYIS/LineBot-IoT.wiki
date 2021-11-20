@@ -44,7 +44,7 @@
 ![](https://i.imgur.com/PMSzfEc.png)
 
 
-### Test your effort!
+## Test your effort!
 - Try send some message to the bot!
 > The link to your bot is in "Messaging API" section of Line Developers Console
 
@@ -55,3 +55,6 @@
 <!-- ![](https://i.imgur.com/0J8hstt.png) -->
 
 <!--![](https://i.imgur.com/0J8hstt.png)-->
+
+## Bind Heroku with Your Github Account
+![](https://i.imgur.com/XVnQWUW.png)
