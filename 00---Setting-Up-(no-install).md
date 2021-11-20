@@ -19,12 +19,24 @@
 
 - Complete the form and press Create
 
-## Clone this Project
-- Click "**Clone**" on the top right of this page
+## Fork this Project
+- Click "**Fork**" on the top right of this page
 
+![](https://i.imgur.com/kbEDDXV.png)
 
 ## Deploy to Heroku
+- Ensure you've forked the project
 
+- Click "**Deploy**" button in readme.md
+
+![](https://i.imgur.com/jky44C8.png)
+
+- Fill in the form
+![](https://i.imgur.com/IkJdX4Z.png)
+
+> **Channel access token** is in "**Messaging API**" section  
+> **Channel Secret** is in "**Basic Settings**" section
+> in Line Developers Console
 
 ## Tell Line where our bot is
 - Go to [Line Developers](https://developers.line.biz/), and key in the url of our bot
