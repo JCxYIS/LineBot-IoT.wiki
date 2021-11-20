@@ -57,4 +57,13 @@
 <!--![](https://i.imgur.com/0J8hstt.png)-->
 
 ## Bind Heroku with Your Github Account
+- 
 ![](https://i.imgur.com/XVnQWUW.png)
+
+- Put project name in
+
+![](https://i.imgur.com/9qOxF4R.png)
+
+- Enable auto deploy
+
+![](https://i.imgur.com/lREwff8.png)
