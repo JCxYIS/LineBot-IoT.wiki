@@ -22,14 +22,6 @@
 ![](https://i.imgur.com/g92On8W.png)
 
 
-## Apply change to Heroku
-- Each time you edit the project, you need to deploy it in order to see the change take effects
-- Deploy commands are
-```
-git add -A 
-git commit -m "DESCRIBE WHAT DID YOU DO SINCE LAST CHANGE HERE"
-git push heroku
-```
 
 ## See the effect
 - After deployed, type random text to trigger the welcome message
