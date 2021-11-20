@@ -36,10 +36,10 @@
 
 > **Channel access token** is in "**Messaging API**" section  
 > **Channel Secret** is in "**Basic Settings**" section
-> in Line Developers Console
+> in [Line Developers Console](https://developers.line.biz/console)
 
 ## Tell Line where our bot is
-- Go to [Line Developers](https://developers.line.biz/), and key in the url of our bot
+- Go to [Line Developers Console](https://developers.line.biz/console), and key in the URL of our bot
 
 ![](https://i.imgur.com/PMSzfEc.png)
 
