@@ -80,3 +80,16 @@ git push heroku master
 ![](https://i.imgur.com/6sCmwRm.png)
 
 <!-- ![](https://i.imgur.com/0J8hstt.png) -->
+
+## Apply change to Heroku
+### Automatic Deploy
+See https://github.com/JCxYIS/LineBot-IoT/wiki/00---Setting-Up-(no-install)#bind-heroku-with-your-github-account
+
+### Manual Deploy
+- Each time you edit the project, you need to deploy it in order to see the change take effects
+- Deploy commands are
+```
+git add -A 
+git commit -m "DESCRIBE WHAT DID YOU DO SINCE LAST CHANGE HERE"
+git push heroku
+```
